@@ -1,5 +1,3 @@
-# Maven_Toys_Sales_Project_Analysis
-
 # 💡 Power Bi Project by Abdul Muiz
 
 # Maven Toys Sales Project Analysis
