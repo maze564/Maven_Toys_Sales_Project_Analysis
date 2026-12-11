@@ -73,7 +73,7 @@ The project uses a **star-schema-inspired relational model** optimized for Power
 
 This model supports **accurate aggregation, filtering, and time-based analysis**.
 
-<img src="Screenshots/Datamodel.png" class="img-fluid">  
+<img width="1128" height="649" alt="image" src="https://github.com/user-attachments/assets/a05086f7-380f-4ccd-9399-0c66c7446d8e" />
 
 ---
 
