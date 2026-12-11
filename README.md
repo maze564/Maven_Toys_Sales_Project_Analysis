@@ -133,7 +133,7 @@ RETURN
 * Toys category is the **top revenue driver**
 * Clear seasonal patterns visible in monthly revenue
 
-<img src="Screenshots/Dashboard.png" class="img-fluid">
+<img width="1576" height="906" alt="image" src="https://github.com/user-attachments/assets/e2f4d6a4-7802-4e7e-806e-59fdce86b808" />
 
 ---
 
@@ -174,7 +174,7 @@ RETURN
 * Certain stores show **high order volume but lower AOV**, indicating upsell opportunities
 * Inventory turnover highlights **fast- vs slow-moving products**
 
-<img src="Screenshots/Dashboard1.png" class="img-fluid">
+<img width="1383" height="909" alt="image" src="https://github.com/user-attachments/assets/a5164fff-11e9-4f12-bf39-9a70d5acd6bf" />
 
 ---
 
